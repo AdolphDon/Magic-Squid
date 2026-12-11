@@ -1,5 +1,38 @@
 # Magic Squid
 
+Android 本地音乐整理工具。扫描你指定的文件夹，补全和编辑 FLAC、MP3、M4A 的标签、
+歌词与封面，并管理「临时目录 → 补全副本 → 归档」的整理流水线。
+
+## 功能
+
+- **音源下载**：粘贴 Qobuz 分享链接，用浏览器的音源站点完成下载，再扫描下载目录导入
+- **音乐补全**：按标题、歌手、专辑、封面检索 MusicBrainz、Cover Art Archive、LRCLIB，
+  支持按条码匹配 Apple、Deezer 与网易云的专辑资料
+- **标签编辑**：单曲/批量编辑标签，歌词时间轴校准，封面写入，改动可撤销
+- **临时托管**：自动检测下载目录的新文件，稳定后移入临时目录并补全，支持专辑 ZIP 解压
+
+## 环境要求
+
+Android 10 及以上。
+
+## 目录结构
+
+```
+src/main/java/com/localmusic/importer/   应用源码
+src/main/res/                           Android 资源
+src/main/assets/                        随包资源与许可证文本
+src/main/AndroidManifest.xml            应用清单
+libs/                                   jaudiotagger 依赖及源码
+build.ps1                               Windows 构建脚本
+```
+
+## 许可证
+
+本项目采用 GPL-3.0，见 [LICENSE](LICENSE)。依赖的 jaudiotagger 采用 LGPL-3.0，
+第三方说明见 `src/main/assets/third-party.txt`。
+
+## 更新记录
+
 0.6.36 临时托管只处理包含 FLAC、MP3 或 M4A 的 ZIP；不含支持音频的 ZIP 会跳过。手动扫描下载目录会隐藏非音乐或无效 ZIP，普通文件也只列出 FLAC、MP3 和 M4A。ZIP 内其他类型的文件不会解出。
 
 0.6.35「托管任务」支持勾选多条并批量删除记录；删除前会确认，且只移除记录，不动音乐文件。单首标签编辑器新增「复制歌曲资料」，汇总当前标题、歌手、专辑、发行和词曲等标签，不包含歌词与封面，方便交给 AI 核对。

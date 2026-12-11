@@ -23,6 +23,7 @@ local-signing.txt
 
 # OS / editor junk
 .DS_Store
+._*
 Thumbs.db
 desktop.ini
 *.swp
@@ -31,9 +32,22 @@ desktop.ini
 # IntelliJ can generate these alongside the project
 .gradle/
 captures/
+.shelf/
+.externalNativeBuild/
 hs_err_pid*
 
 # Android build outputs
 *.dex
 *.idsig
 .cxx/
+gen/
+bin/
+
+# Compiler and test output
+*.class
+*.hprof
+TEST-*.xml
+
+# Patch and merge leftovers
+*.orig
+*.rej
