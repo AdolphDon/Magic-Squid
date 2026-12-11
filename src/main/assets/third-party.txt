@@ -1,0 +1,10 @@
+jaudiotagger 3.0.1 (LGPL)
+Copyright JThink Ltd and contributors.
+Source: https://repo.maven.apache.org/maven2/net/jthink/jaudiotagger/3.0.1/jaudiotagger-3.0.1-sources.jar
+License: https://www.gnu.org/licenses/lgpl-3.0.html
+
+The Magic Squid source bundle supplies the build script and dependency source
+needed to rebuild and relink the APK using a replacement jaudiotagger jar.
+
+Arcod client protocol reference (MIT): https://github.com/fufu-noir/arcod
+Lyrico external edit protocol (Apache-2.0): https://github.com/Replica0110/Lyrico

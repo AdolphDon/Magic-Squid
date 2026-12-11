@@ -1,0 +1,39 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# build.ps1 output (APK, dex, signing keystore and password)
+build/
+*.apk
+
+# Android / local SDK config
+local.properties
+
+# Signing material - never commit private keys or their passwords
+*.jks
+*.keystore
+*.p12
+*.pfx
+signing.properties
+local-signing.txt
+
+# Logs
+*.log
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# IntelliJ can generate these alongside the project
+.gradle/
+captures/
+hs_err_pid*
+
+# Android build outputs
+*.dex
+*.idsig
+.cxx/

@@ -1,0 +1,73 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#0A1A3B"
+        android:pathData="M24,0H84C98,0 108,10 108,24V84C108,98 98,108 84,108H24C10,108 0,98 0,84V24C0,10 10,0 24,0Z" />
+    <path
+        android:fillColor="#142C54"
+        android:pathData="M14,69A39,39 0,0 1,88 34C80,41 80,56 89,65A39,39 0,0 1,14 69Z" />
+
+    <!-- Headphone band, fins and curled arms sit behind the face. -->
+    <path
+        android:pathData="M26,59V49C26,35 36,26 49,26C62,26 72,36 72,49V59"
+        android:strokeColor="#A3B9FA"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5" />
+    <path
+        android:fillColor="#279FAB"
+        android:pathData="M37,32C29,34 25,43 25,51L35,47ZM61,32C69,34 73,43 73,51L63,47Z" />
+    <path
+        android:pathData="M32,63C26,67 24,73 27,78C30,83 36,82 37,77M41,65C36,76 35,86 43,88C48,89 51,85 49,81M52,67C50,75 53,84 59,84C65,84 67,79 64,76M61,65C65,75 72,78 78,73C83,69 84,62 81,58"
+        android:strokeColor="#47C9C1"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5.5" />
+    <path
+        android:fillColor="#76E8D6"
+        android:pathData="M48,16C50,15 55,20 59,27C67,38 70,47 69,55C68,65 60,72 49,72C37,72 29,65 29,56C28,44 37,25 48,16Z" />
+    <path
+        android:fillColor="#50CEC4"
+        android:pathData="M57,24C65,40 65,50 62,57C57,68 44,69 35,66C41,73 54,74 62,68C74,59 70,44 64,34Z" />
+    <path
+        android:pathData="M39,38Q42,31 47,26"
+        android:strokeColor="#C6FFEC"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="#142C54"
+        android:pathData="M39,51A3.2,4 0,1 0,45.4 51A3.2,4 0,1 0,39 51ZM53,51A3.2,4 0,1 0,59.4 51A3.2,4 0,1 0,53 51Z" />
+    <path
+        android:pathData="M45,60Q49,64 53,60"
+        android:strokeColor="#142C54"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#657BC5"
+        android:pathData="M22,52C22,48 26,46 30,47L32,47V64H28C24,64 22,61 22,58ZM76,52C76,48 72,46 68,47L66,47V64H70C74,64 76,61 76,58Z" />
+    <path
+        android:pathData="M30,49V62M68,49V62"
+        android:strokeColor="#CBD7FF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+
+    <!-- Gold wand and the tentacle wrapped around its handle. -->
+    <path
+        android:pathData="M76,74L89,45"
+        android:strokeColor="#FFCB6B"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+    <path
+        android:pathData="M77,66Q80,67 83,64"
+        android:strokeColor="#76E8D6"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5" />
+    <path
+        android:fillColor="#FFE59F"
+        android:pathData="M89,30L92,39L101,42L92,45L89,54L86,45L77,42L86,39Z" />
+    <path
+        android:fillColor="#FFE59F"
+        android:pathData="M78,18L79.5,22.5L84,24L79.5,25.5L78,30L76.5,25.5L72,24L76.5,22.5ZM19,28L20.5,32.5L25,34L20.5,35.5L19,40L17.5,35.5L13,34L17.5,32.5Z" />
+</vector>

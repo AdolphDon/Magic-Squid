@@ -1,0 +1,19 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#00796B</item>
+        <item name="android:colorControlActivated">#00796B</item>
+        <item name="android:alertDialogTheme">@style/MusicDialog</item>
+        <item name="android:windowBackground">#F6F8FA</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="MusicDialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#006C60</item>
+        <item name="android:colorControlActivated">#006C60</item>
+        <item name="android:textColorPrimary">#202B36</item>
+        <item name="android:textColorSecondary">#586773</item>
+    </style>
+</resources>
